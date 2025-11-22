@@ -1,0 +1,988 @@
+body{
+    padding: 0;
+    margin: 0;
+
+}
+.main1{
+    height: 650vh;
+    width: 100%;
+background: linear-gradient(90deg, rgb(250, 52, 52) 0%, rgb(255, 149, 149) 15% ,rgb(255, 177, 33) 50%,rgb(174, 255, 99)75% , rgba(150, 150, 245, 0.938) 100%);
+     background-size: 400% 400%; /* Très important pour l'effet de mouvement */
+  animation: mainb 10s ease infinite;
+}
+
+/* Animation */
+@keyframes mainb {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.main1 header{
+    height: 80px;
+    width: 100%;
+    background: linear-gradient(90deg, rgb(250, 52, 52) 0%, rgb(255, 149, 149) 15% ,rgb(255, 177, 33) 50%,rgb(174, 255, 99)75% , rgba(150, 150, 245, 0.938) 100%);
+     background-size: 400% 400%; /* Très important pour l'effet de mouvement */
+  animation: gradientMove 10s ease infinite;
+  position: fixed;
+  top:0;
+  z-index: 1000;
+}
+.main1 header.scrolled {
+  /* Gradient plus foncé quand on scroll */
+  background: linear-gradient(90deg, rgb(255, 102, 102), rgb(160, 255, 87), rgb(114, 114, 255));
+}
+/* Animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.main1 header nav{
+    height: 76px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     position: fixed;
+  top:0;
+  z-index: 10000;
+}
+.main1 header nav.scrolled {
+  background: #fff;
+}
+.main1 header nav.scrolled:hover{
+     background: linear-gradient(90deg, rgb(255, 102, 102), rgb(160, 255, 87), rgb(114, 114, 255));
+}
+
+.main1 header nav .logo{
+    height:30px;
+    margin-left:10%;
+    position: relative;
+}
+.main1 header nav .logo img{
+    position: absolute;
+    height:100%;
+    margin-left:10%;
+}
+.main1 header nav ul{
+    display: flex;
+    gap: 30px;
+}
+
+.main1 header nav i {
+    font-size: 25px;
+    font-weight: 550;
+    margin-right: 10%;
+}
+.main1 header nav .iconmenu{
+    width: 200px;
+}
+.main1 header nav ul a {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-weight: 0;
+    padding: 7px;
+}
+
+.main1 header nav ul a p{
+    font-size: 20px;
+}
+
+.main1 header nav ul a:hover{
+    background: rgb(0, 0, 0);
+    color: aliceblue;
+}
+
+.main1 header nav ul .menu2:hover span{
+    display:block;
+}
+
+.main1 header nav ul .menua span{
+z-index: 10000;
+}
+
+.main1 header nav ul .menu1 span{
+    position: fixed;
+    height: 350px;
+    width: 100%;
+    background:linear-gradient(180deg, rgb(255, 141, 141) 0%,rgb(123, 255, 193) 50%, rgb(152, 193, 255) 100%) ;
+    display: none;
+    top:11%;
+    border-top: 15px solid black;
+    left: 0;
+    overflow: hidden;
+}
+.main1 header nav ul .menu1 span .part1{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.main1 header nav ul .menu1 span .write1{
+    width: 300px;
+    height: 100%;
+    text-align: left;
+    border-right: 1px solid rgb(46, 46, 46);
+    padding: 15px;
+    
+}
+.main1 header nav ul .menu1 span .part1 h1{
+    font-size: 45px;
+    color: rgb(54, 54, 54);
+    letter-spacing: 2px;
+    margin: 0;
+}
+.main1 header nav ul .menu1 span .part1 h2{
+    font-size: 25px;
+    color: black;
+    letter-spacing: 2px;
+}
+.main1 header nav ul .menu1 span .part1 p{
+    font-size: 15px;
+    color: black;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main1 header nav ul .menu1 span .part1 button{
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    width: 90%;
+    height: 50px;
+    border: none;
+    outline: none;
+}
+.main1 header nav ul .menu1 span .part1 button:hover{
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(155, 0, 0);
+    width: 90%;
+    border: none;
+    outline: none;
+    
+}
+.main1 header nav ul .menu1 span .part1 img{
+    height:90% ;
+    width: 250px;
+    margin: 10px;
+}
+.write2{
+    height: 100%;
+    width: 320px;
+    background: rgba(255, 0, 0, 0);
+    text-align: left;
+    margin: 20px;
+}
+.main1 header nav ul .menu1 span .write2 p{
+ font-size: 19px;
+ border-bottom: 1px solid rgb(29, 29, 29);
+ font-weight: 550;
+}
+.write3{
+    height: 100%;
+    width: 320px;
+    background: rgba(255, 0, 0, 0);
+    text-align: left;
+    margin: 20px;
+}
+.main1 header nav ul .menu1 span .write3 .wp{
+ font-size: 19px;
+ border-bottom: 1px solid rgb(29, 29, 29);
+ font-weight: 550;
+}
+.main1 header nav ul .menu1 span .write3 .wp1{
+  font-size: 15px;
+  color: rgb(63, 63, 63);
+}
+
+
+.main1 header nav ul .menu1:hover span{
+    display: block;
+}
+.main1 header nav ul .menu2 span .part2{
+    display: flex;
+    height:100%;
+}
+
+.main1 header nav ul .menu2 span .part2 img{
+    height:90% ;
+    width: 250px;
+    margin: 10px;
+}
+
+.main1 header nav ul .menu2 span .writee1{
+    width: 300px;
+    height: 90%;
+    text-align: left;
+    border-right: 1px solid rgb(46, 46, 46);
+    padding: 15px;
+    
+}
+
+.main1 header nav ul .menu2 span .part2 h1{
+    font-size: 45px;
+    color: rgb(54, 54, 54);
+    letter-spacing: 2px;
+    margin: 0;
+}
+.main1 header nav ul .menu2 span .part2 h2{
+    font-size: 25px;
+    color: black;
+    letter-spacing: 2px;
+}
+.main1 header nav ul .menu2 span .part2 p{
+    font-size: 15px;
+    color: black;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main1 header nav ul .menu2 span .part2 button{
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    width: 90%;
+    height: 50px;
+    border: none;
+    outline: none;
+    margin-top: 40px;
+}
+.main1 header nav ul .menu2 span .part2 button:hover{
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(155, 0, 0);
+    width: 90%;
+    border: none;
+    outline: none;
+    
+}
+.main1 header nav ul .menu2 span .writee2{
+    width:100%;
+    height: 90%;
+    text-align: left;
+    background:rgba(255, 0, 0, 0);
+    padding: 15px;
+    display: flex;
+}
+.main1 header nav ul .menu2 span .writee2 .wtp{
+    font-size: 15px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid black;
+    padding-bottom:5px;
+}
+.main1 header nav ul .menu2 span .writee2 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: rgb(97, 97, 97);
+}
+.main1 header nav ul .menu2 span .writee2 .wt{
+    width: 20%;
+}
+.main1 header nav ul .menu2 span .writee2 .wt .view-1{
+    margin-top: 50px;
+}
+
+
+
+
+.main1 header nav ul .menu3 span .part3{
+    display: flex;
+    height:100%;
+}
+
+.main1 header nav ul .menu3 span .part3 img{
+    height:90% ;
+    width: 250px;
+    margin: 10px;
+}
+
+.main1 header nav ul .menu3 span .writeee1{
+    width: 300px;
+    height: 90%;
+    text-align: left;
+    border-right: 1px solid rgb(46, 46, 46);
+    padding: 15px;
+    
+}
+
+.main1 header nav ul .menu3 span .part3 h1{
+    font-size: 45px;
+    color: rgb(54, 54, 54);
+    letter-spacing: 2px;
+    margin: 0;
+}
+.main1 header nav ul .menu3 span .part3 h2{
+    font-size: 25px;
+    color: black;
+    letter-spacing: 2px;
+}
+.main1 header nav ul .menu3 span .part3 p{
+    font-size: 15px;
+    color: black;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main1 header nav ul .menu3 span .part3 button{
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    width: 90%;
+    height: 50px;
+    border: none;
+    outline: none;
+    margin-top: 60px;
+}
+.main1 header nav ul .menu3 span .part3 button:hover{
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(155, 0, 0);
+    width: 90%;
+    border: none;
+    outline: none;
+    
+}
+
+.main1 header nav ul .menu3 span .writeee2{
+    width:100%;
+    height: 90%;
+    text-align: left;
+    background:rgba(255, 0, 0, 0);
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+}
+.main1 header nav ul .menu3 span .writeee2 .wtp{
+    font-size: 17px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid black;
+    padding-bottom:5px;
+}
+.main1 header nav ul .menu3 span .writeee2 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: rgb(97, 97, 97);
+}
+.main1 header nav ul .menu3 span .writeee2 .wt{
+    width: 25%;
+}
+
+
+
+.main1 header nav ul .menu4 span .part4{
+    display: flex;
+    height:100%;
+}
+
+.main1 header nav ul .menu4 span .part4 img{
+    height:90% ;
+    width: 250px;
+    margin: 10px;
+}
+
+.main1 header nav ul .menu4 span .writeeee1{
+    width: 300px;
+    height: 90%;
+    text-align: left;
+    border-right: 1px solid rgb(46, 46, 46);
+    padding: 15px;
+    
+}
+
+.main1 header nav ul .menu4 span .part4 h1{
+    font-size: 45px;
+    color: rgb(54, 54, 54);
+    letter-spacing: 2px;
+    margin: 0;
+}
+.main1 header nav ul .menu4 span .part4 h2{
+    font-size: 25px;
+    color: black;
+    letter-spacing: 2px;
+}
+.main1 header nav ul .menu4 span .part4 p{
+    font-size: 15px;
+    color: black;
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main1 header nav ul .menu4 span .part4 button{
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    width: 90%;
+    height: 50px;
+    border: none;
+    outline: none;
+    margin-top: 20px;
+}
+.main1 header nav ul .menu4 span .part4 button:hover{
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(155, 0, 0);
+    width: 90%;
+    border: none;
+    outline: none;
+    
+}
+
+.main1 header nav ul .menu4 span .writeeee2{
+    width:100%;
+    height: 90%;
+    text-align: left;
+    background:rgba(255, 0, 0, 0);
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+}
+.main1 header nav ul .menu4 span .writeeee2 .wtp{
+    font-size: 17px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    border-bottom: 1px solid black;
+    padding-bottom:5px;
+}
+.main1 header nav ul .menu4 span .writeeee2 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: rgb(97, 97, 97);
+}
+.main1 header nav ul .menu4 span .writeeee2 .wt{
+    width: 50%;
+}
+
+
+
+
+
+.main1 header nav ul .menu2 span{
+    position: fixed;
+    height: 350px;
+    width: 100%;
+    background:linear-gradient(180deg, rgb(255, 141, 141) 0%,rgb(123, 255, 193) 50%, rgb(152, 193, 255) 100%) ;
+    display: none;
+    top:11%;
+    border-top: 15px solid black;
+    left:0;
+}
+
+.main1 header nav ul .menu3 span{
+    position: fixed;
+    height: 350px;
+    width: 100%;
+    background:linear-gradient(180deg, rgb(255, 141, 141) 0%,rgb(123, 255, 193) 50%, rgb(152, 193, 255) 100%) ;
+    display: none;
+    top:11%;
+    border-top: 15px solid black;
+    left: 0;
+}
+.main1 header nav ul .menu3:hover span{
+    display: block;
+}
+
+.main1 header nav ul .menu4 span{
+    position:fixed;
+    height: 350px;
+    width: 100%;
+    background:linear-gradient(180deg, rgb(255, 141, 141) 0%,rgb(123, 255, 193) 50%, rgb(152, 193, 255) 100%) ;
+    display: none;
+    top:11%;
+    border-top: 15px solid black;
+    left: 0;
+}
+.main1 header nav ul .menu4:hover span{
+    display: block;
+}
+
+.main1 header nav .iconmenu0 .menuic{
+    display: none;
+}
+.main1 header nav .iconmenu0{
+    display:flex;
+    justify-content: right;
+}
+
+.main1 header nav .iconmenu0 .xicon{
+    display:none;
+    justify-content: right;
+}
+
+
+
+@media screen and (max-width:1200px){
+
+.main1 header nav ul{
+    display:none;
+    width: 100%;
+    height: 80vh;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+    
+}
+.main1 header nav .iconmenu {
+    width:20%;
+    padding: 10px;
+    display:none;
+}
+
+.main1 header nav .logo .iconmenu0 .menuic{
+    display:flex;
+    font-size: 40px;
+    margin: 0;
+    
+}
+.main1 header nav .iconmenu i{
+    display:none;
+}
+.main1 header nav{
+    height:62px;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    z-index: 15;
+    
+}
+.main1 header nav.scrolled:hover{
+     background: rgba(255, 255, 255, 0);
+}
+.main1 header nav .logo{
+    height: 50px;
+    z-index: 3;
+    width: 100%; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 0;
+ 
+}
+.main1 header nav  .logo img{
+    height: 70%;
+    left: 50%;
+    z-index: 3;
+    position: absolute;
+    margin: 0;
+    transform: translateX(-50%);
+}
+.main1 header nav .iconmenu0{
+    display:flex;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.main1 header nav.active ul{
+    display:flex;
+    flex-direction: column;
+    width: 100%;
+    height: 1500vh;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+    
+}
+.main1 header nav.active ul a{
+    border-bottom:1px solid rgb(73, 73, 73) ;
+    height: 30px;
+}
+.main1 header nav.active ul a:hover{
+    background: rgba(252, 2, 2, 0);
+    color: aliceblue;
+}
+.main1 header nav.active ul a p{
+    margin: 0;
+}
+.main1 header nav.active .iconmenu i{
+    display:block;
+}
+.main1 header nav.active .iconmenu0{
+    display:flex;
+    justify-content:left;
+    align-items: center;
+    text-align: center;
+}
+.main1 header nav.active .logo{
+    height: 60px;
+    z-index: 3;
+    position: relative;
+    width: 100%;
+    margin-bottom:50px;
+    margin-top: 0;
+    margin-right: 0;
+    margin-left: 0;
+    display: flex;
+    align-items: center;
+
+}
+.main1 header nav.active .logo img{
+    height: 70%;
+    left: 50%;
+    z-index: 3;
+    position: absolute;
+    transform: translateX(-50%);
+    margin: 0;
+}
+.main1 header nav.active{
+    height:100vh;
+    width: 100%;
+      background: linear-gradient(90deg, rgb(250, 52, 52) 0%, rgb(255, 149, 149) 15% ,rgb(255, 177, 33) 50%,rgb(174, 255, 99)75% , rgba(150, 150, 245, 0.938) 100%);
+    display: flex;
+    flex-direction: column;
+    z-index: 15;
+    overflow: auto;
+    padding-top: 7px;
+}
+.main1 header{
+    height: 70px;
+    width: 100%;
+    background: linear-gradient(90deg, rgb(250, 52, 52) 0%, rgb(255, 149, 149) 15% ,rgb(255, 177, 33) 50%,rgb(174, 255, 99)75% , rgba(150, 150, 245, 0.938) 100%);
+     background-size: 400% 400%; /* Très important pour l'effet de mouvement */
+  animation: gradientMove 10s ease infinite;
+ 
+}
+
+
+.main1 header nav.active .logo .iconmenu0 i{
+    width: 50px;
+    height: 50px;
+    font-size: 40px;
+    display:flex;
+    margin: 0;
+
+}
+.main1 header nav ul .menua:hover span{
+    display: none;
+}
+.main1 header nav.active .logo .iconmenu0 .menuic{
+    display:none;
+    font-size: 40px;
+    margin: 0;
+    
+}
+.main1 header nav.active .iconmenu {
+    width:30%;
+    padding: 10px;
+    display: flex;
+    height: 70px;
+}
+
+}
+.cont1{
+    height: 120vh;
+    width: 100%;
+    position: relative;
+    
+
+}
+
+.contpresent{
+    position: absolute;
+    height: 90vh;
+    width: 95%;
+    background: rgba(255, 0, 0, 0);
+    top:100px;
+    z-index: 1;
+    display: flex;
+    overflow-x: scroll;
+    border-radius: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.contpresent::-webkit-scrollbar{
+    display:none;
+    height: 3px;
+}
+
+.expm{
+    position: absolute;
+    height: 100%;
+    width:100%;
+    
+}
+.explomain1{
+    background:url(img/explo1.webp);
+    background-size:cover;
+    background-repeat: no-repeat;
+    position: absolute;
+
+}
+
+.explomain2{
+    background: url(img/explo2.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 100%;
+}
+.explomain3{
+    background: url(img/explo3.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 200%;
+}
+
+.explomain4{
+    background: url(img/explo4.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 300%;
+}
+
+.explomain5{
+    background: url(img/explo5.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 400%;
+}
+
+.indicator1{
+    margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        position: absolute;
+        top: 92%;
+        width: 100%;
+}
+.indicator1 span {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: white;
+        transition: background 0.3s;
+        cursor: pointer;
+      }
+
+      .indicator1 span.active {
+        background: black;
+      }
+
+
+.contpresent1{
+    height: 70vh;
+    width: 100%;
+    background: rgba(255, 169, 169, 0);
+}
+
+.contphead{
+    width: 90%;
+    margin-left: 30px;
+}
+.contphead h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 750;
+    font-size: 3.3rem;
+}
+.contpart1{
+    width: 100%;
+    height: 110vh;
+    display: flex;
+    gap: 20px;
+}
+.pcvcont1{
+    width: 100%;
+    height: 100vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+   margin: 20px;
+   
+}
+.pcvcont1-2{
+    width: 100%;
+    height: 123vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+   margin: 20px;
+   
+}
+
+.pcvpart1{
+    width:100%;
+    height: 80vh;
+    background: red;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    transition: .4s;
+    
+}
+
+.pcvimg1{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 255, 0);
+    border-radius: 30px;
+    animation: pcvim 3s ease infinite;
+}
+.pcvimg1:hover{
+    background:linear-gradient(90deg,rgba(119, 119, 247, 0.425) 0%, rgba(97, 97, 97, 0.473) 15% ,rgba(4, 66, 136, 0.404) 50%,rgba(168, 168, 168, 0.438)75% , rgba(59, 59, 184, 0.356) 100%);
+     background-size: 400% 400%;
+}
+.pcvpart1:hover img{
+    transform: scale(1.1);
+    transition: .4s;
+    
+
+}
+
+.pcvpart1 img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+    transition: .4s;
+    border-radius: 30px;
+}
+@keyframes pcvim {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.conttext1{
+    width: 500px;
+}
+
+.conttext1 h2{
+font-size: 2rem;
+margin: 10px;
+font-family: Arial, Helvetica, sans-serif;
+}
+.conttext1 p{
+font-size: 1.2rem;
+margin-top: 20px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 600;
+}
+
+
+
+
+@media screen and (max-width:1200px){
+
+.contphead{
+    width: 90%;
+    margin-left: 30px;
+    text-align:center;
+}
+.contphead h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 750;
+    font-size: 2.2rem;
+}
+.contpart1{
+    width: 100%;
+    height: 250vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.pcvpart1{
+    width: 70%;
+    height: 100%;
+    background: red;
+    border-radius: 30px;
+    margin: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: .4s;
+    transform: translateX(-50%);
+    left: 50%;
+
+}
+.conttext1{
+    
+   margin-left: 20%;
+}
+.pcvcont1{
+    width: 100%;
+    height: 100vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+   margin:0;
+
+
+}
+.conttext1 h2{
+font-size: 2rem;
+margin:0;
+font-family: Arial, Helvetica, sans-serif;
+}
+.conttext1 p{
+font-size: 1.2rem;
+margin-top: 20px;
+font-family: Arial, Helvetica, sans-serif;
+}
+.pcvcont1-2{
+    width: 100%;
+    height: 123vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+   margin:0;
+   
+}
+
+}
+
+
+
